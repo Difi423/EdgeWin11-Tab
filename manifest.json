@@ -1,0 +1,26 @@
+{
+  "manifest_version": 3,
+  "name": "Win11 Tab — Быстрый доступ",
+  "version": "3.8.2",
+  "description": "Минималистичная стартовая страница в стиле Windows 11 с группировкой сайтов в папки",
+  "permissions": [
+    "tabs",
+    "storage"
+  ],
+  "host_permissions": [
+    "https://*/*",
+    "http://*/*"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "chrome_url_overrides": {
+    "newtab": "newtab.html"
+  },
+  "icons": {
+    "16": "icons/icon16.png",
+    "32": "icons/icon32.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  }
+}
