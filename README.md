@@ -69,4 +69,5 @@
 
 Расширение работает полностью локально и не отправляет историю посещений или личные данные на сторонние серверы. Подробнее см. в [PRIVACY.md](PRIVACY.md).
 
-![Uploading image.png…]()
+<img width="2545" height="1276" alt="Снимок экрана 2026-12-12 212220" src="https://github.com/user-attachments/assets/57a352f1-b894-4620-873e-e337e3fa6ca7" />
+
